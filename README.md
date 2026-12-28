@@ -20,31 +20,13 @@
 
 ## 系統架構
 
-```mermaid
-flowchart LR
-    TOF["VL53L0X<br/>雷射測距"] -- "I2C" --> MCU["ESP32-S3"]
-    TP["XPT2046<br/>觸控"] -- "SPI" --> MCU
-    PC["電腦<br/>指令與 CSV 記錄"] <-- "UART 115200" --> MCU
-    MCU -- "PWM 50 Hz" --> SERVO["SG90<br/>伺服馬達"]
-    MCU -- "SPI" --> LCD["ILI9341<br/>2.8 吋螢幕"]
-    MCU -- "GPIO" --> ALERT["LED／蜂鳴器<br/>選配"]
-```
+![系統架構與接線圖](docs/images/architecture.png)
 
 ### 追蹤流程
 
 每完成一趟掃描，就依有沒有找到目標切換階段：
 
-```mermaid
-stateDiagram-v2
-    direction LR
-    [*] --> SEARCH
-    SEARCH --> LOCK: 找到目標
-    LOCK --> TRACK: 再次找到
-    LOCK --> LOST: 找不到
-    TRACK --> LOST: 找不到
-    LOST --> TRACK: 找回目標
-    LOST --> SEARCH: 兩趟仍找不到
-```
+![追蹤階段轉移圖](docs/images/tracking-states.png)
 
 | 階段 | 掃描範圍 | 間隔 |
 |---|---|---|
@@ -68,6 +50,8 @@ TRACK 階段只要持續找到目標就會維持不變。相鄰兩點以上的�
 | LED ×3、330 Ω 電阻 ×3、有源蜂鳴器模組 | 選配 |
 
 ### 接線
+
+各模組的連接方式見上方[系統架構圖](#系統架構)，完整腳位如下：
 
 | 模組 | 腳位 | ESP32-S3 |
 |---|---|---|
