@@ -1,0 +1,6 @@
+stop_normal n=300 median=7.0 p95=48.7 max=53.2
+stop_hang n=300 median=105.9 p95=159.6 max=167.6
+max_loop=54.7
+track_pass=919
+search_pass=1515
+angle_err n=3134 bad=0 worst=0.0

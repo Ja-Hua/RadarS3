@@ -1,0 +1,28 @@
+R01   PASS 
+R02   PASS 
+R03   PASS 
+R04   PASS 
+R05   PASS 
+R06   FAIL settle 0->-60 only 136.2 ms
+R07   PASS 
+R08   PASS 
+R09   PASS 
+R09b  PASS 
+R09c  PASS 
+R10   PASS 
+R11   PASS 
+R12   PASS 
+R13   PASS 
+R14   PASS 
+R15   PASS 
+R16   PASS 
+R17   PASS 
+R18   PASS 
+R19   PASS 
+R20   PASS 
+E01   FAIL settle 25->-60 only 208.0 ms
+E02   PASS 
+E03   FAIL settle 0->-60 only 136.2 ms
+E04   FAIL settle 0->-60 only 136.2 ms
+E05   PASS 
+TOTAL 23/27

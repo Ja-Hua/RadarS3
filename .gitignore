@@ -1,0 +1,8 @@
+out/
+ext/
+.DS_Store
+__MACOSX/
+__pycache__/
+*.mov
+*.mp4
+radar_*.csv
