@@ -1,8 +1,10 @@
-out/
-ext/
+# Build output
+build/
+
+# Recorded data
+radar_*.csv
+
+# OS / editor
 .DS_Store
 __MACOSX/
-__pycache__/
-*.mov
-*.mp4
-radar_*.csv
+.vscode/

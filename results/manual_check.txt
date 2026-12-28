@@ -1,6 +1,0 @@
-使用手冊對照（tests/manual.cpp）：馬達校正參數、開機自動啟動、畫面 L/R、測試黃點、待機 GATE 顯示
-original  5/5
-A_first   0/5
-B_first   0/5
-A_LLM     5/5
-B_MIAT    5/5
